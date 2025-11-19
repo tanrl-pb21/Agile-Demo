@@ -1,1 +1,1 @@
-app
+agile_ci_demo
